@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Parking Lot System</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+}
+
+header {
+    background: #10243e;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #55d6be;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #10243e, #176b87);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #176b87;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+section p {
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.card h3 {
+    color: #176b87;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.dark {
+    background: #e7eff5;
+}
+
+.button {
+    display: inline-block;
+    background: #55d6be;
+    color: #10243e;
+    padding: 14px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+footer {
+    background: #10243e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+    nav a {
+        display: inline-block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>SMART PARKING</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#concepts">OOP Concepts</a>
+        <a href="#design">Design</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Smart Parking Lot System</h1>
+    <p>AAT Hackathon Project</p>
+    <p>Exploring Object-Oriented Programming
+    through a Smart Parking Management System.</p>
+    <a href="#about" class="button">Explore Project</a>
+</div>
+
+<section id="about">
+    <h2>Project Overview</h2>
+    <p>
+        The Smart Parking Lot System is a project
+        that demonstrates the application of
+        Object-Oriented Programming concepts
+        in parking management.
+        It focuses on system requirements,
+        classes, objects, payment handling
+        and parking-related operations.
+    </p>
+</section>
+
+<section class="dark" id="concepts">
+    <h2>OOP Concepts Used</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Classes and Objects</h3>
+            <p>Identifying classes such as Vehicle,
+            Parking Spot and Payment Interface.</p>
+        </div>
+
+        <div class="card">
+            <h3>Inheritance</h3>
+            <p>Organizing related classes
+            using inheritance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Polymorphism</h3>
+            <p>Demonstrating different
+            behaviors through polymorphism.</p>
+        </div>
+
+        <div class="card">
+            <h3>Encapsulation</h3>
+            <p>Protecting data and controlling
+            access to class members.</p>
+        </div>
+
+        <div class="card">
+            <h3>Abstraction</h3>
+            <p>Representing essential features
+            while hiding implementation details.</p>
+        </div>
+
+        <div class="card">
+            <h3>Interfaces</h3>
+            <p>Demonstrating payment,
+            sensor and notification contracts.</p>
+        </div>
+    </div>
+</section>
+
+<section id="design">
+    <h2>Design Patterns</h2>
+    <p>
+        Exploring the role of design patterns
+        in organizing and structuring
+        Smart Parking System components.
+    </p>
+</section>
+
+<section class="dark">
+    <h2>System Implementation</h2>
+    <p>
+        The project includes Java source code
+        and program outputs demonstrating
+        the implementation of OOP concepts.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Thank You!</h2>
+    <p>Thank you for exploring our
+    Smart Parking Lot System project.</p>
+</section>
+
+<footer>
+    <p>AAT Hackathon | Smart Parking Lot System</p>
+    <p>Java Object-Oriented Programming Project</p>
+</footer>
+
+</body>
+</html>
